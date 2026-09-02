@@ -17,7 +17,7 @@ Before deploying the protocol, ensure the host machine meets the following requi
 
 ### 1. Clone the Repository
 ```bash
-git clone git@github.com:AlistairL1/Birthday.git
+git clone https://github.com/AlistairL1/Birthday.git
 cd Birthday
 ```
 ### 2. Install Python Dependencies
