@@ -58,6 +58,14 @@ cat << "ENDART"
                    __/ |       __/ |
                   |___/       |___/ 
 ENDART
+    elif [[ "$NAME_UPPER" == "NOAH" ]]; then
+cat << "ENDART"
+ _   _  ___    _    _   _
+| \ | |/ _ \  / \  | | | |
+|  \| | | | |/ _ \ | |_| |
+| |\  | |_| / ___ \|  _  |
+|_| \_|\___/_/   \_\_| |_|
+ENDART
     else
         echo ""
         echo "   *** $NAME_UPPER ***"
